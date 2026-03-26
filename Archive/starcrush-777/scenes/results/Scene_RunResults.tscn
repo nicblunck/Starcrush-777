@@ -1,0 +1,41 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/results/RunResults_Controller.gd" id=1]
+
+[node name="Scene_RunResults" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource(1)
+
+[node name="Panel" type="Panel" parent="."]
+anchor_left = 0.2
+anchor_top = 0.2
+anchor_right = 0.8
+anchor_bottom = 0.8
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+anchor_left = 0.05
+anchor_top = 0.05
+anchor_right = 0.95
+anchor_bottom = 0.95
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TitleLabel" type="Label" parent="Panel/VBox"]
+text = "Run Results"
+align = 1
+
+[node name="TimeLabel" type="Label" parent="Panel/VBox"]
+text = "Time:"
+
+[node name="StarlingsLabel" type="Label" parent="Panel/VBox"]
+text = "Starlings:"
+
+[node name="GradeLabel" type="Label" parent="Panel/VBox"]
+text = "Grade:"
+
+[node name="RestartButton" type="Button" parent="Panel/VBox"]
+text = "Restart"
+
+[node name="MenuButton" type="Button" parent="Panel/VBox"]
+text = "Return to Menu"

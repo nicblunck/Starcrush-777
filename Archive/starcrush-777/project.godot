@@ -1,0 +1,46 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Starcrush 777"
+run/main_scene="res://scenes/run_select/Scene_RunSelect.tscn"
+config/features=PackedStringArray("4.6", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+GameState="*res://autoload/GameState.gd"
+SaveManager="*res://autoload/SaveManager.gd"
+
+[input]
+
+lane_0={}
+lane_1={}
+lane_2={}
+lane_3={}
+lane_4={}
+lane_5={}
+confirm={}
+cancel={}
+pause={}
+move_up={}
+move_down={}
+move_left={}
+move_right={}
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
